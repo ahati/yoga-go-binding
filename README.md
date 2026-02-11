@@ -1,7 +1,7 @@
 # Yoga Go Bindings
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/opentui/yoga-go.svg)](https://pkg.go.dev/github.com/opentui/yoga-go)
-[![Go Report Card](https://goreportcard.com/badge/github.com/opentui/yoga-go)](https://goreportcard.com/report/github.com/opentui/yoga-go)
+[![Go Reference](https://pkg.go.dev/badge/github.com/ahati/yoga-go-binding.svg)](https://pkg.go.dev/github.com/ahati/yoga-go-binding)
+[![Go Report Card](https://goreportcard.com/badge/github.com/ahati/yoga-go-binding)](https://goreportcard.com/report/github.com/ahati/yoga-go-binding)
 
 Go bindings for [Yoga](https://yogalayout.com/), a cross-platform layout engine that implements Flexbox. Yoga enables developers to build flexible and responsive layouts using the familiar Flexbox paradigm.
 
@@ -17,7 +17,7 @@ Go bindings for [Yoga](https://yogalayout.com/), a cross-platform layout engine 
 ## Installation
 
 ```bash
-go get github.com/opentui/yoga-go
+go get github.com/ahati/yoga-go-binding
 ```
 
 ### Prerequisites
@@ -69,7 +69,7 @@ package main
 
 import (
     "fmt"
-    "github.com/opentui/yoga-go"
+    "github.com/ahati/yoga-go-binding"
 )
 
 func main() {

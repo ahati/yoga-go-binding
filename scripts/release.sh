@@ -13,7 +13,7 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 # Configuration
-REPO="opentui/yoga-go"
+REPO="ahati/yoga-go-binding"
 DEFAULT_BRANCH="main"
 
 # Functions
@@ -144,7 +144,7 @@ log_success "Build successful!"
 
 # Update version in go.mod if needed
 log_info "Checking go.mod..."
-if ! grep -q "module github.com/opentui/yoga-go" go.mod; then
+if ! grep -q "module github.com/ahati/yoga-go-binding" go.mod; then
     log_error "go.mod doesn't contain expected module path!"
     exit 1
 fi
@@ -159,7 +159,7 @@ cat > "$RELEASE_NOTES_FILE" << EOF
 ### Installation
 
 \`\`\`bash
-go get github.com/opentui/yoga-go@$VERSION
+go get github.com/ahati/yoga-go-binding@$VERSION
 \`\`\`
 
 ### What's Changed
@@ -191,8 +191,8 @@ cat >> "$RELEASE_NOTES_FILE" << EOF
 
 \`\`\`bash
 # Verify the release
-go mod download github.com/opentui/yoga-go@$VERSION
-go get github.com/opentui/yoga-go@$VERSION
+go mod download github.com/ahati/yoga-go-binding@$VERSION
+go get github.com/ahati/yoga-go-binding@$VERSION
 \`\`\`
 EOF
 

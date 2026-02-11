@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/opentui/yoga-go"
+	"github.com/ahati/yoga-go-binding"
 )
 
 func main() {

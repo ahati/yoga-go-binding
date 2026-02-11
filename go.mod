@@ -1,4 +1,4 @@
-module github.com/opentui/yoga-go
+module github.com/ahati/yoga-go-binding
 
 go 1.21
 

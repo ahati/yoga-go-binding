@@ -1,7 +1,7 @@
-module github.com/opentui/yoga-go/examples/basic
+module github.com/ahati/yoga-go-binding/examples/basic
 
 go 1.21
 
-replace github.com/opentui/yoga-go => ../..
+replace github.com/ahati/yoga-go-binding => ../..
 
-require github.com/opentui/yoga-go v0.0.0
+require github.com/ahati/yoga-go-binding v0.0.0
